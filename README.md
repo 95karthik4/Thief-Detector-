@@ -1,4 +1,4 @@
-# 🕵️‍♂️ Thief Detector: Motion Detection Security System
+# 🕵️‍♂️ Thief Detector: Motion Detection Security System [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/95karthik4/Thief-Detector-)
 
 ![Python](https://img.shields.io/badge/Python-3.8%2B-blue) ![OpenCV](https://img.shields.io/badge/Library-OpenCV-green) ![Computer Vision](https://img.shields.io/badge/Field-Computer%20Vision-red)
 
